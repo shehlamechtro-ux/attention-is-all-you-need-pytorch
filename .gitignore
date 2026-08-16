@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints / data (large files -- don't commit)
+*.pt
+*.pth
+best_model.pt
+bpe_tokenizer.json
+*.gz
+train.en
+train.de
+val.en
+val.de
+
+# OS
+.DS_Store
